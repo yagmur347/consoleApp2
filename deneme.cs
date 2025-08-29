@@ -6,7 +6,6 @@
 
 // Console.Write("yaşınız: ");
 // var yas = Console.ReadLine();
-
 // string mesaj = $"{ad} {soyad} isimli kişi {yas} yaşındadır";
 //  Console.WriteLine(mesaj);
 
