@@ -1,0 +1,14 @@
+/Users/yagmur/Desktop/consoleApp/bin/Debug/net8.0/consoleApp
+/Users/yagmur/Desktop/consoleApp/bin/Debug/net8.0/consoleApp.deps.json
+/Users/yagmur/Desktop/consoleApp/bin/Debug/net8.0/consoleApp.runtimeconfig.json
+/Users/yagmur/Desktop/consoleApp/bin/Debug/net8.0/consoleApp.dll
+/Users/yagmur/Desktop/consoleApp/bin/Debug/net8.0/consoleApp.pdb
+/Users/yagmur/Desktop/consoleApp/obj/Debug/net8.0/consoleApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/yagmur/Desktop/consoleApp/obj/Debug/net8.0/consoleApp.AssemblyInfoInputs.cache
+/Users/yagmur/Desktop/consoleApp/obj/Debug/net8.0/consoleApp.AssemblyInfo.cs
+/Users/yagmur/Desktop/consoleApp/obj/Debug/net8.0/consoleApp.csproj.CoreCompileInputs.cache
+/Users/yagmur/Desktop/consoleApp/obj/Debug/net8.0/consoleApp.dll
+/Users/yagmur/Desktop/consoleApp/obj/Debug/net8.0/refint/consoleApp.dll
+/Users/yagmur/Desktop/consoleApp/obj/Debug/net8.0/consoleApp.pdb
+/Users/yagmur/Desktop/consoleApp/obj/Debug/net8.0/consoleApp.genruntimeconfig.cache
+/Users/yagmur/Desktop/consoleApp/obj/Debug/net8.0/ref/consoleApp.dll
